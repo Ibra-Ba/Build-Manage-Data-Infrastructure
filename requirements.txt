@@ -1,0 +1,10 @@
+pandas
+requests
+scrapy
+pyspark
+boto3
+sqlalchemy
+psycopg2-binary
+plotly
+#jupyter 
+#ipykernel
